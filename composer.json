@@ -15,10 +15,15 @@
         }
     },
     "require": {
-        "php": "^7.4 || ^8.0 ",
+        "php": "^8.3",
         "pccomponentes/ddd": "^2.0 || ^3.0 || ^4.0"
     },
     "require-dev": {
-        "pccomponentes/coding-standard": "^1.1"
+        "pccomponentes/coding-standard": "^3.3.5"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
