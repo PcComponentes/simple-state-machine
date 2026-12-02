@@ -7,5 +7,9 @@ use PcComponentes\Ddd\Domain\Model\ValueObject\StringValueObject;
 
 interface StatusChangeNotAllowedException
 {
-    public static function from(StringValueObject $id, StringValueObject $currentStatus, StringValueObject $newStatus): self;
+    public static function from(
+        StringValueObject $id,
+        StringValueObject $currentStatus,
+        StringValueObject $newStatus,
+    ): self;
 }
