@@ -2,6 +2,7 @@ FROM php:8.4-cli-alpine3.23
 
 RUN apk add --no-cache \
         libzip-dev \
+        git \
         openssl-dev && \
     docker-php-ext-install -j$(nproc) \
         zip

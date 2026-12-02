@@ -14,16 +14,30 @@
             "PcComponentes\\SimpleStateMachine\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "PcComponentes\\SimpleStateMachine\\Tests\\": "tests/"
+        }
+    },
     "require": {
         "php": "^8.3",
         "pccomponentes/ddd": "^2.0 || ^3.0 || ^4.0"
     },
     "require-dev": {
-        "pccomponentes/coding-standard": "^3.3.5"
+        "pccomponentes/coding-standard": "^3.3.5",
+        "phpro/grumphp": "^2.27.2",
+        "phpstan/phpstan": "^2.3",
+        "phpunit/phpunit": "^13.0"
+    },
+    "scripts": {
+        "post-install-cmd": "@install-hooks",
+        "post-update-cmd": "@install-hooks",
+        "install-hooks": "if [ \"$COMPOSER_DEV_MODE\" = 1 ] && [ -e .git ]; then vendor/bin/grumphp git:init; fi"
     },
     "config": {
         "allow-plugins": {
-            "dealerdirect/phpcodesniffer-composer-installer": true
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpro/grumphp": false
         }
     }
 }
